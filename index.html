@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💻 PCMaster Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TechZone Store - Juan Camilo De La Pava</h1>
+    <p>Componentes de alto rendimiento para verdaderos gamers</p>
+  </header>
+
+  <main>
+    <!-- Catálogo -->
+    <section id="productos" class="productos"></section>
+
+    <!-- Carrito -->
+    <aside class="carrito">
+      <h2>🧾 Carrito de Compras (0)</h2>
+      <ul id="lista-carrito"></ul>
+      <p><strong>Total: $<span id="total">0.00</span></strong></p>
+
+      <div class="botones-carrito">
+        <button onclick="vaciarCarrito()" class="vaciar">🗑 Vaciar Carrito</button>
+        <!-- El botón “Finalizar Compra” se añade desde el script -->
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <p>© 2025 PCMaster Store — Inspirado en la potencia de Razer y Nvidia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
